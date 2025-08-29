@@ -1,0 +1,6 @@
+langchain
+langchain-openai
+langchain-huggingface
+pydantic
+python-dotenv  
+
